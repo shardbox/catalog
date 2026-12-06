@@ -68,5 +68,7 @@ shards:
     by Shrine for Ruby
 - github: kemalcr/spec-kemal
   description: Easy testing for Kemal
+- github: spcbeck/vite-crystal
+  description: Framework-agnostic Vite backend integration
 - github: crystal-loot/webdrivers.cr
   description: Manage your Selenium Webdrivers with Crystal
