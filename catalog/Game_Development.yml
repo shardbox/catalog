@@ -3,6 +3,10 @@ name: Game Development
 shards:
 - github: Groogy/boleite
   description: Framework for developing Games
+- git: https://codeberg.org/crame-engine/crame
+  description: A lovely and crystally game engine
+  mirrors:
+  - github: crame-engine/crame
 - github: da1nerd/crash
   description: An entity-component-system framework
 - github: mswieboda/cray
