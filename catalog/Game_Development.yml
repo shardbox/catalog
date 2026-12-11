@@ -7,7 +7,6 @@ shards:
   description: A lovely and crystally game engine
   mirrors:
   - github: crame-engine/crame
-    role: mirror
 - github: da1nerd/crash
   description: An entity-component-system framework
 - github: mswieboda/cray
