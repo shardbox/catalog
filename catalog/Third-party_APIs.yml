@@ -61,6 +61,8 @@ shards:
   description: A tip bot for use on discordapp.com
 - github: jeromegn/docker.cr
   description: Docker API client
+- gitlab: senthillai/freeimagetovideo-cr
+  description: Crystal SDK and MCP storyboard client for Free Image to Video
 - github: krthr/gcp-tts.cr
   description: Google Text-To-Speech API client
 - github: mccallofthewild/gdax
