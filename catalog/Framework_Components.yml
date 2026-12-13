@@ -69,7 +69,7 @@ shards:
 - github: kemalcr/spec-kemal
   description: Easy testing for Kemal
 - github: spcbeck/static-assets
-  description: Production static asset HTTP::Handler with Brotli/Gzip precompression,
+  description: Handler for static HTTP assets with Brotli/Gzip precompression,
     ETags, and byte ranges
 - github: spcbeck/vite-crystal
   description: Framework-agnostic Vite backend integration
