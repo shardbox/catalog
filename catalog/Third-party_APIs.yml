@@ -90,6 +90,8 @@ shards:
   description: Access the Keycloak admin API
 - github: spoved/kube-client.cr
   description: Crystal client library for the Kubernetes (1.11+) API
+- github: ck1387/luroa-cr
+  description: Crystal SDK and MCP/A2A spec builder for dual-engine AI image and native-audio video workflows (https://luroa.ai/)
 - github: petoem/mixpanel-crystal
   description: A library for sending events to Mixpanel
 - github: wout/mollie.cr
