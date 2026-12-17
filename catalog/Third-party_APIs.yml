@@ -5,6 +5,8 @@ shards:
   description: An unofficial SDK supporting popular AWS APIs
 - github: omarroth/audible.cr
   description: Interface for Audible's internal API
+- github: Autotouch-AI/autotouch-crystal
+  description: SDK for the [Autotouch AI](https://www.autotouch.ai) REST API
 - github: sdogruyol/aws
   description: Unofficial AWS SDK
 - github: y2k2mt/aws-credentials
