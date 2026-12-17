@@ -39,6 +39,9 @@ shards:
     forms
 - github: rogeriozambon/http-protection
   description: Protection against typical web attacks
+- github: spcbeck/http-security
+  description: HTTP security middleware for CSP with nonces, security headers, CSRF,
+    and CORS
 - github: ysbaddaden/http2
   description: HTTP/2 Protocol Implementation
 - github: mamantoha/http_proxy
