@@ -1,6 +1,10 @@
 ---
 name: GUI library
 shards:
+- git: https://git.sr.ht/~ninjapanzer/clay-cr
+  description: Bindings for Clay, a renderer-agnostic UI layout library
+  mirrors:
+  - github: developmeh/clay-cr
 - github: Iainmon/Cocoa.cr
   description: A framework for developing macOS apps with a GUI
 - github: watzon/cru
