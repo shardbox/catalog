@@ -47,6 +47,8 @@ shards:
   description: Functional programming library
 - github: f/equiv
   description: Recommendation engine
+- github: stjmelliott/freight-ai-readiness-cr
+  description: Freight AI readiness scoring and dispatch/detention ROI modeling
 - github: Sija/gphoto2-web.cr
   description: Web API for libgphoto2
 - github: krthr/haye.cr
