@@ -21,6 +21,8 @@ shards:
   description: MongoDB driver
 - github: kaukas/crystal-cassandra
   description: A Cassandra driver
+- github: skuznetsov/crystal-click
+  description: Native and HTTP ClickHouse client with offline MergeTree support
 - github: crystal-lang/crystal-db
   description: Common database API
 - github: maiha/crystal-examples
