@@ -2,7 +2,7 @@
 name: HTML Builders
 shards:
 - codeberg: gunbolt/blueprint
-  description: Write reusable and testable view templates in plain Crystal
+  description: Type-safe, component-based HTML DSL
   mirrors:
   - github: gunbolt/blueprint
     role: legacy
