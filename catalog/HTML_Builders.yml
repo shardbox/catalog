@@ -1,7 +1,7 @@
 ---
 name: HTML Builders
 shards:
-- codeberg: gunbolt/blueprint
+- git: https://codeberg.org/gunbolt/blueprint
   description: Type-safe, component-based HTML DSL
   mirrors:
   - github: gunbolt/blueprint
