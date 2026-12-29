@@ -60,6 +60,8 @@ shards:
   description: Display images within the terminal using the ITerm2 Inline Images Protocol
 - github: crystal-lang/json_mapping.cr
   description: Provides the legacy JSON.mapping macro method
+- github: kahvitarjous/kilohinta-crystal
+  description: Compare grocery offers by price per kilo (EUR/kg)
 - github: eltanin-engine/lirith
   description: Graphics engine
   mirrors:
