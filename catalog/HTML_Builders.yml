@@ -1,10 +1,12 @@
 ---
 name: HTML Builders
 shards:
-- github: stephannv/blueprint
+- git: https://codeberg.org/gunbolt/blueprint
   description: Type-safe, component-based HTML DSL
   mirrors:
   - github: gunbolt/blueprint
+    role: legacy
+  - github: stephannv/blueprint
     role: legacy
 - github: westonganger/form_builder.cr
   description: Dead simple HTML form builder for Crystal with built-in support for
